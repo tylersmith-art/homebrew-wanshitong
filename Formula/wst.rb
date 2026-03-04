@@ -1,8 +1,8 @@
 class Wst < Formula
   desc "Wan Shi Tong CLI - Architecture knowledge search"
   homepage "https://github.com/tylersmith-art/wanshitong"
-  url "https://github.com/tylersmith-art/wanshitong/releases/download/v0.0.1/wst-bundle.js"
-  sha256 "993a90063af6b7843b09ea7497aaa08900a9cf0848e50104484e57013c2365ce"
+  url "https://github.com/tylersmith-art/wanshitong/releases/download/v0.0.1/wst-0.0.1.tar.gz"
+  sha256 "690629085e84d204cf87b46df8d7e113d47a6210865c055d174b29bf29ed54c3"
   license "MIT"
   version "0.0.1"
 
